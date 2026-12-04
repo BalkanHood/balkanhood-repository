@@ -1,20 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
+
     <addon id="plugin.program.balkanhood"
            name="BalkanHood"
            version="0.2.5"
            provider-name="BalkanHood">
+
         <requires>
             <import addon="xbmc.python" version="3.0.1"/>
         </requires>
+
         <extension point="xbmc.python.script"
                    library="main.py"/>
+
         <extension point="xbmc.addon.metadata">
             <summary lang="en_GB">BalkanHood Addon Store</summary>
-            <description lang="en_GB">
-                Browse and manage compatible Kodi add-ons and repositories.
-            </description>
+            <description lang="en_GB">Browse and manage compatible Kodi add-ons and repositories.</description>
             <platform>all</platform>
         </extension>
+
     </addon>
+
+    <addon id="repository.balkanhood"
+           name="BalkanHood Repository"
+           version="0.1.0"
+           provider-name="BalkanHood">
+
+        <requires>
+            <import addon="xbmc.addon" version="12.0.0"/>
+        </requires>
+
+        <extension point="xbmc.addon.repository"
+                   name="BalkanHood Repository">
+            <dir>
+                <info compressed="false">https://balkanhood.github.io/balkanhood-repository/repo/addons.xml</info>
+                <checksum>https://balkanhood.github.io/balkanhood-repository/repo/addons.xml.md5</checksum>
+                <datadir zip="true">https://balkanhood.github.io/balkanhood-repository/repo/</datadir>
+                <hashes>false</hashes>
+            </dir>
+        </extension>
+
+        <extension point="xbmc.addon.metadata">
+            <summary lang="en_GB">BalkanHood Official Repository</summary>
+            <description lang="en_GB">Official repository for BalkanHood add-ons.</description>
+            <platform>all</platform>
+        </extension>
+
+    </addon>
+
 </addons>
