@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addons>
+
+    <addon id="plugin.program.balkanhood"
+           name="BalkanHood"
+           version="0.2.5"
+           provider-name="BalkanHood">
+
+        <requires>
+            <import addon="xbmc.python" version="3.0.1"/>
+        </requires>
+
+        <extension point="xbmc.python.script"
+                   library="main.py"/>
+
+        <extension point="xbmc.addon.metadata">
+            <summary lang="en_GB">BalkanHood Addon Store</summary>
+            <description lang="en_GB">
+                Browse and manage compatible Kodi add-ons and repositories.
+            </description>
+            <platform>all</platform>
+        </extension>
+
+    </addon>
+
+</addons>
