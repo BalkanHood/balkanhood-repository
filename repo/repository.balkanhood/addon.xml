@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon
+    id="repository.balkanhood"
+    name="BalkanHood Repository"
+    version="0.1.0"
+    provider-name="BalkanHood">
+
+    <requires>
+        <import addon="xbmc.addon" version="12.0.0"/>
+    </requires>
+
+    <extension
+        point="xbmc.addon.repository"
+        name="BalkanHood Repository">
+
+        <dir>
+            <info compressed="false">https://balkanhood.github.io/balkanhood-repository/repo/addons.xml</info>
+            <checksum>https://balkanhood.github.io/balkanhood-repository/repo/addons.xml.md5</checksum>
+            <datadir zip="true">https://balkanhood.github.io/balkanhood-repository/repo/</datadir>
+            <hashes>false</hashes>
+        </dir>
+
+    </extension>
+
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">BalkanHood add-on repository</summary>
+        <description lang="en_GB">Official repository for BalkanHood add-ons and authorized packages.</description>
+        <platform>all</platform>
+    </extension>
+
+</addon>
